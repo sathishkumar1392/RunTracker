@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="logo_content_description">Run Tracker Logo</string>
+    <string name="run_tracker">Run Tracker</string>
+    <string name="run_tracker_welcome">Welcome to RunTracker!</string>
+    <string name="run_tracker_des">Track your runs, set goals and achieve fitness milestone with our intuitive app.</string>
+    <string name="run_tracker_sign_in">Sign In</string>
+    <string name="run_tracker_sign_up">Sign Up</string>
+</resources>
