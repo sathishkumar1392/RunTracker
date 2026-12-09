@@ -76,23 +76,24 @@ fun IntroScreen(
 			)
 
 			Spacer(Modifier.height(32.dp))
-			RunTrackerActionButton(
+
+			RunTrackerOutlinedActionButton(
 				modifier = Modifier.fillMaxWidth(),
 				text = stringResource(R.string.run_tracker_sign_in),
 				isLoading = false,
 				onClick = {
-
-				},
+					onAction(IntoAction.OnSignUpClick)
+				}
 			)
 
 			Spacer(modifier = Modifier.height(16.dp))
-			RunTrackerOutlinedActionButton(
+			RunTrackerActionButton(
 				modifier = Modifier.fillMaxWidth(),
 				text = stringResource(R.string.run_tracker_sign_up),
 				isLoading = false,
 				onClick = {
-
-				}
+					onAction(IntoAction.OnSignInClick)
+				},
 			)
 		}
 
@@ -104,7 +105,7 @@ private fun RunTrackerLogoVertical(
 	modifier: Modifier = Modifier
 ) {
 	Column(
-		modifier= modifier,
+		modifier = modifier,
 		horizontalAlignment = Alignment.CenterHorizontally
 	) {
 		Icon(

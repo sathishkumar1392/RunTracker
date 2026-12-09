@@ -5,5 +5,5 @@
     <string name="run_tracker_welcome">Welcome to RunTracker!</string>
     <string name="run_tracker_des">Track your runs, set goals and achieve fitness milestone with our intuitive app.</string>
     <string name="run_tracker_sign_in">Sign In</string>
-    <string name="run_tracker_sign_up">Sign Up</string>
+    <string name="run_tracker_sign_up">Sign up</string>
 </resources>
